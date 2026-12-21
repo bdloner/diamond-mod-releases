@@ -16,7 +16,7 @@
       "subtitle": "ม็อดซับไทยและข้อความภาษาไทยภายในเกม",
       "subtitle_en": "Thai subtitles and in-game text localization",
       "team": "Diamond Hands",
-      "version": "v1.0.2",
+      "version": "v1.0.3",
       "updated_at": "2026-12-21",
       "category": "Open World",
       "platforms": [
@@ -46,7 +46,7 @@
         {
           "source": "thai_text.bin",
           "target": "thai_text.bin",
-          "size_bytes": 54662670
+          "size_bytes": 54662645
         },
         {
           "source": "title_font.ttf",
@@ -59,9 +59,9 @@
         "gta6_thai.log"
       ],
       "changelog": [
-        "เพิ่ม hook ชั้นที่ 2 ที่ TableSearch (0x03758400) เพื่อดักจับ hash ที่ถูกแปลง (remapped hash) สำหรับบทพูด NPC และข้อความในเกม",
-        "ปรับปรุง LookupEntryCore ให้รองรับทั้ง hash ก่อน/หลังแปลง และเพิ่มตัวบันทึก TEXT MISS (จำกัด 200 รายการต่อรอบ) เพื่อตรวจหาข้อความตกหล่นได้ทันที",
-        "อัปเดตชุดข้อมูลคำแปลเป็น G6TE v2 (575,038 รายการ) ให้ตรงกับตัวปลั๊กอินล่าสุด"
+        "??????????????? 'Here we go' / 'Oh, here we go' ???? 43 ??????????????????????????????????????????????? 4 ??? (????????..., ???????..., ?????!/?????????!, ??????? ?)",
+        "??????????????????? G6TE v2 ???? (575,038 ??????) ???????????????????",
+        "?????????????????????????????? TableSearch hook (0x03758400) ???????????? TEXT MISS ??? v1.0.2"
       ],
       "features": [
         "ซับไทยและบทสนทนาภาษาไทยที่เป็นธรรมชาติ อ่านง่าย",
@@ -76,10 +76,10 @@
         "Clean one-click uninstall and restore"
       ],
       "download_url": "https://github.com/bdloner/diamond-mod-releases/releases/download/gta6-v1.0.2/gta6-thai-v1.0.2.zip",
-      "sha256": "135b3b0ba695f1c0b15d29b4a68a7d1447ba9335fcb2989412ab3fbf5f66a92a",
-      "size_bytes": 54861197,
-      "release_tag": "gta6-v1.0.2",
-      "package_size_bytes": 54861197,
+      "sha256": "1966c954a649396bbef3f56bf66db5386f515e443845cf289fc99d0f9c7986c4",
+      "size_bytes": 54861172,
+      "release_tag": "gta6-v1.0.3",
+      "package_size_bytes": 54861172,
       "progress": {
         "updated_at": "2026-12-21",
         "translated_done": 575127,
@@ -128,9 +128,9 @@
         ]
       },
       "changelog_en": [
-        "Added secondary hook on TableSearch (0x03758400) to catch remapped hashes for NPC dialogue and in-game text",
-        "Updated LookupEntryCore to handle both raw and remapped hashes with capped TEXT MISS logging (200/session) for diagnostics",
-        "Synced G6TE v2 encrypted translation pack (575,038 entries) with the latest DLL build"
+        "Refined 43 'Here we go' / 'Oh, here we go' lines into natural spoken Thai matched to 4 context tones (annoyed, tense, hyped, sarcastic)",
+        "Rebuilt encrypted G6TE v2 translation pack (575,038 entries)",
+        "Retained TableSearch hook (0x03758400) and capped TEXT MISS logging from v1.0.2"
       ],
       "team_profile": {
         "name": "Diamond Hands",
