@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generated_at": "2026-12-21 15:43:52",
+  "generated_at": "2026-12-21 15:48:48",
   "launcher": {
     "version": "1.0.0",
     "download_url": "https://github.com/bdloner/diamond-mod-releases/releases/download/launcher-v1.0.0/DiamondModLauncher.exe",
@@ -16,7 +16,7 @@
       "subtitle": "ม็อดซับไทยและข้อความภาษาไทยภายในเกม",
       "subtitle_en": "Thai subtitles and in-game text localization",
       "team": "Diamond Hands",
-      "version": "v1.0.0",
+      "version": "v1.0.1",
       "updated_at": "2026-12-21",
       "category": "Open World",
       "platforms": [
@@ -47,11 +47,6 @@
           "target": "thai_text.bin"
         },
         {
-          "source": "thai_titles.txt",
-          "target": "thai_titles.txt",
-          "optional": true
-        },
-        {
           "source": "title_font.ttf",
           "target": "title_font.ttf",
           "optional": true
@@ -61,9 +56,9 @@
         "gta6_thai.log"
       ],
       "changelog": [
-        "เปิดให้ใช้งานเวอร์ชันแรก (v1.0.0)",
-        "รองรับการติดตั้งและคืนค่ากลับเป็นต้นฉบับได้ในคลิกเดียว",
-        "รองรับการอัปเดตเวอร์ชันใหม่ผ่านตัวเปิดเกมได้โดยตรง"
+        "??????????????????????????????????????????????????????????????????????????????????",
+        "?????????????????????????????????????????????????????????",
+        "??????????????????????????????????????????????????????????????????????????????"
       ],
       "features": [
         "ซับไทยและบทสนทนาภาษาไทยที่เป็นธรรมชาติ อ่านง่าย",
@@ -77,10 +72,10 @@
         "Checks file readiness automatically before installing",
         "Clean one-click uninstall and restore"
       ],
-      "download_url": "https://github.com/bdloner/diamond-mod-releases/releases/download/gta6-v1.0.0/gta6-thai-v1.0.0.zip",
-      "sha256": "42b96acb13a37931fca3e452061b1f890563228122f5bbf9b94456896f24821c",
-      "size_bytes": 16340802,
-      "release_tag": "gta6-v1.0.0"
+      "download_url": "https://github.com/bdloner/diamond-mod-releases/releases/download/gta6-v1.0.1/gta6-thai-v1.0.1.zip",
+      "sha256": "709a39e4878102e509ea4000ca5ccd009502fb3bd842b544ff6ba41537481650",
+      "size_bytes": 54860424,
+      "release_tag": "gta6-v1.0.1"
     }
   ]
 }
