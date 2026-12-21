@@ -4,8 +4,8 @@
   "launcher": {
     "version": "1.0.6",
     "download_url": "https://github.com/bdloner/diamond-mod-releases/releases/download/launcher-latest/DiamondModLauncher.exe",
-    "sha256": "d20c2a221652e9373d7420bfe00ef9ef16c837bd24b837072e92e7988c69940b",
-    "size_bytes": 12761764,
+    "sha256": "3ce4595482a5257d70c7ade0684d7c2ffcad636273439be992c48310d777cea0",
+    "size_bytes": 12762458,
     "updated_at": "2026-12-21"
   },
   "mods": [
