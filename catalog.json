@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generated_at": "2026-12-21 19:00:43",
+  "generated_at": "2026-12-21 21:25:07",
   "launcher": {
     "version": "1.0.8",
     "download_url": "https://github.com/bdloner/diamond-mod-releases/releases/download/launcher-latest/DiamondModLauncher.exe",
@@ -16,7 +16,7 @@
       "subtitle": "ม็อดซับไทยและข้อความภาษาไทยภายในเกม",
       "subtitle_en": "Thai subtitles and in-game text localization",
       "team": "Diamond Hands",
-      "version": "v1.0.4",
+      "version": "v1.0.5",
       "updated_at": "2026-12-21",
       "category": "Open World",
       "platforms": [
@@ -46,7 +46,7 @@
         {
           "source": "thai_text.bin",
           "target": "thai_text.bin",
-          "size_bytes": 54662673
+          "size_bytes": 54663026
         },
         {
           "source": "title_font.ttf",
@@ -59,9 +59,9 @@
         "gta6_thai.log"
       ],
       "changelog": [
-        "?????????????? PIN ??????????????????? (com_kbos_shopau.csv / 03892433) ???? '??? ?????? ???????????' ???????????????? (hash_684c1cd834359099 / f85441d8) ???? '???????...'",
-        "???????? 'Here we go' / 'Oh, here we go' ??????????????????? 4 ?????? 43 ???",
-        "????????????????? v1.0.4 ???????? SHA-256 ??????????????????????????"
+        "ตรวจสอบและแก้ไขสรรพนาม/ความสัมพันธ์ทั่วทั้งเกม 38 รายการ (เปลี่ยนคำเรียก 'ลูก' จากไบรอันและตัวละครที่ไม่ใช่พ่อแม่ เป็น ไอ้หนุ่ม/พ่อหนุ่ม/ไอ้หนู/เพื่อน ตามบริบท)",
+        "แก้ไขการตัดบรรทัดกลางคำภาษาไทยทั้งหมด 688 จุด ให้ครบคำก่อนขึ้นบรรทัดใหม่ (ไม่ตัดแยกสระหน้า เช่น แ/ล้ว หรือกลางคำ เช่น บอ/กว่า)",
+        "เพิ่มช่องว่างก่อนตัดบรรทัด (~n~) หลังวรรณยุกต์และสระลอยทั้งหมด 16,893+ จุด พร้อมอัปเดตตัวคอมไพล์และจัดวรรคข้อความแชตในมือถือให้ไม่ตัดกลางคำ (v1.0.5)"
       ],
       "features": [
         "ซับไทยและบทสนทนาภาษาไทยที่เป็นธรรมชาติ อ่านง่าย",
@@ -75,11 +75,11 @@
         "Checks file readiness automatically before installing",
         "Clean one-click uninstall and restore"
       ],
-      "download_url": "https://github.com/bdloner/diamond-mod-releases/releases/download/gta6-v1.0.4/gta6-thai-v1.0.4.zip",
-      "sha256": "03ae0f2df6e92a8ae2d7b6c64caad591e77ac371511c0590d5a86efd3c4d97a0",
-      "size_bytes": 54861200,
-      "release_tag": "gta6-v1.0.4",
-      "package_size_bytes": 54861200,
+      "download_url": "https://github.com/bdloner/diamond-mod-releases/releases/download/gta6-v1.0.5/gta6-thai-v1.0.5.zip",
+      "sha256": "0fd568ea9f424a26a1ffe1dbc712a1b9ed1a2edd71b6ea660ada495b0137d8e8",
+      "size_bytes": 54867169,
+      "release_tag": "gta6-v1.0.5",
+      "package_size_bytes": 54867169,
       "progress": {
         "updated_at": "2026-12-21",
         "translated_done": 575127,
