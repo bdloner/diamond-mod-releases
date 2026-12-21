@@ -2,10 +2,10 @@
   "schema": 2,
   "generated_at": "2026-12-21 19:00:43",
   "launcher": {
-    "version": "1.0.7",
+    "version": "1.0.8",
     "download_url": "https://github.com/bdloner/diamond-mod-releases/releases/download/launcher-latest/DiamondModLauncher.exe",
-    "sha256": "40957b480f0016217b6ef0d4685e5bc2f26edcaef099faac1d633c7ae32249b0",
-    "size_bytes": 12762515,
+    "sha256": "818d99f1e7699f51ff98db2950171dbfb841f111026ae71ba2eb6c8e4678b300",
+    "size_bytes": 12763621,
     "updated_at": "2026-12-21"
   },
   "mods": [
@@ -75,7 +75,7 @@
         "Checks file readiness automatically before installing",
         "Clean one-click uninstall and restore"
       ],
-      "download_url": "https://github.com/bdloner/diamond-mod-releases/releases/download/gta6-v1.0.2/gta6-thai-v1.0.2.zip",
+      "download_url": "https://github.com/bdloner/diamond-mod-releases/releases/download/gta6-v1.0.4/gta6-thai-v1.0.4.zip",
       "sha256": "03ae0f2df6e92a8ae2d7b6c64caad591e77ac371511c0590d5a86efd3c4d97a0",
       "size_bytes": 54861200,
       "release_tag": "gta6-v1.0.4",
