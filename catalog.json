@@ -1,0 +1,86 @@
+{
+  "schema": 2,
+  "generated_at": "2026-12-21 15:43:52",
+  "launcher": {
+    "version": "1.0.0",
+    "download_url": "https://github.com/bdloner/diamond-mod-releases/releases/download/launcher-v1.0.0/DiamondModLauncher.exe",
+    "sha256": "9880543834a0d70e7132adad6b4ecd9499e8ff3732ee1a672460977055a39b24",
+    "size_bytes": 12500923,
+    "updated_at": "2026-12-21"
+  },
+  "mods": [
+    {
+      "id": "gta6-thai",
+      "game_id": "game:gta6",
+      "title": "Grand Theft Auto VI",
+      "subtitle": "ม็อดซับไทยและข้อความภาษาไทยภายในเกม",
+      "subtitle_en": "Thai subtitles and in-game text localization",
+      "team": "Diamond Hands",
+      "version": "v1.0.0",
+      "updated_at": "2026-12-21",
+      "category": "Open World",
+      "platforms": [
+        "standalone"
+      ],
+      "platform_label": "PC",
+      "handler": "runner_mods",
+      "process_name": "",
+      "accent": "#22D3EE",
+      "featured": true,
+      "cover": "assets/gta6_cover.jpg",
+      "hero": "assets/gta6_hero.jpg",
+      "description": "แปลซับไตเติล บทสนทนา และข้อความหลักภายในเกมเป็นภาษาไทยด้วยสำนวนที่เป็นธรรมชาติ อ่านง่าย พร้อมฟอนต์ภาษาไทยที่ออกแบบมาให้เข้ากับตัวเกม",
+      "description_en": "Natural Thai translation for subtitles, dialogue, and key in-game text with custom Thai fonts designed to fit the game cleanly.",
+      "detect_paths": [
+        "%LOCALAPPDATA%\\AmericasLauncher\\sources\\vodka\\target\\release",
+        "%LOCALAPPDATA%\\AmericasLauncher"
+      ],
+      "target_dir": "%LOCALAPPDATA%\\AmericasLauncher\\sources\\vodka\\target\\release\\mods",
+      "launch_hint": "outputs\\Play-Thai.cmd",
+      "files": [
+        {
+          "source": "gta6_thai.dll",
+          "target": "gta6_thai.dll"
+        },
+        {
+          "source": "thai_text.bin",
+          "target": "thai_text.bin"
+        },
+        {
+          "source": "thai_titles.txt",
+          "target": "thai_titles.txt",
+          "optional": true
+        },
+        {
+          "source": "title_font.ttf",
+          "target": "title_font.ttf",
+          "optional": true
+        }
+      ],
+      "cleanup_on_uninstall": [
+        "gta6_thai.log"
+      ],
+      "changelog": [
+        "เปิดให้ใช้งานเวอร์ชันแรก (v1.0.0)",
+        "รองรับการติดตั้งและคืนค่ากลับเป็นต้นฉบับได้ในคลิกเดียว",
+        "รองรับการอัปเดตเวอร์ชันใหม่ผ่านตัวเปิดเกมได้โดยตรง"
+      ],
+      "features": [
+        "ซับไทยและบทสนทนาภาษาไทยที่เป็นธรรมชาติ อ่านง่าย",
+        "ฟอนต์ภาษาไทยคมชัด เข้ากับหน้าตาของเกม",
+        "ตรวจสอบความเรียบร้อยของไฟล์ก่อนติดตั้งทุกครั้ง",
+        "ถอนม็อดและคืนค่าเดิมได้สะอาดในคลิกเดียว"
+      ],
+      "features_en": [
+        "Natural, easy-to-read Thai subtitles and dialogue",
+        "Crisp Thai fonts styled to match the game",
+        "Checks file readiness automatically before installing",
+        "Clean one-click uninstall and restore"
+      ],
+      "download_url": "https://github.com/bdloner/diamond-mod-releases/releases/download/gta6-v1.0.0/gta6-thai-v1.0.0.zip",
+      "sha256": "42b96acb13a37931fca3e452061b1f890563228122f5bbf9b94456896f24821c",
+      "size_bytes": 16340802,
+      "release_tag": "gta6-v1.0.0"
+    }
+  ]
+}
