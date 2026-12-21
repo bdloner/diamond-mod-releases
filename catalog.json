@@ -2,10 +2,10 @@
   "schema": 2,
   "generated_at": "2026-12-21 16:14:13",
   "launcher": {
-    "version": "1.0.4",
+    "version": "1.0.5",
     "download_url": "https://github.com/bdloner/diamond-mod-releases/releases/download/launcher-latest/DiamondModLauncher.exe",
-    "sha256": "445f13ca6bc282891d1aa8cceae1d40ff87b3c3a309040eea3d3da1d04b58b07",
-    "size_bytes": 12760220,
+    "sha256": "0196f4fbc969c600a8b466d92b13f26f8c11fcac1b6e12a4f129fc6d0c4b713a",
+    "size_bytes": 12762915,
     "updated_at": "2026-12-21"
   },
   "mods": [
@@ -40,15 +40,18 @@
       "files": [
         {
           "source": "gta6_thai.dll",
-          "target": "gta6_thai.dll"
+          "target": "gta6_thai.dll",
+          "size_bytes": 217600
         },
         {
           "source": "thai_text.bin",
-          "target": "thai_text.bin"
+          "target": "thai_text.bin",
+          "size_bytes": 54662670
         },
         {
           "source": "title_font.ttf",
           "target": "title_font.ttf",
+          "size_bytes": 174796,
           "optional": true
         }
       ],
@@ -56,9 +59,9 @@
         "gta6_thai.log"
       ],
       "changelog": [
-        "??????????????????????????????????????????????????????????????????????????????????",
-        "?????????????????????????????????????????????????????????",
-        "??????????????????????????????????????????????????????????????????????????????"
+        "เข้ารหัสไฟล์คำแปลและข้อความไตเติลทั้งหมดรวมเป็นชุดข้อมูลเดียวเพื่อป้องกันการคัดลอก",
+        "ตรวจสอบความสมบูรณ์ของไฟล์อัตโนมัติในหน่วยความจำก่อนแสดงผล",
+        "ปรับปรุงตัวเสริมการทำงานภายในเกมให้ปลอดภัยขึ้นและไม่บันทึกข้อความแปลลงไฟล์ล็อก"
       ],
       "features": [
         "ซับไทยและบทสนทนาภาษาไทยที่เป็นธรรมชาติ อ่านง่าย",
@@ -75,7 +78,71 @@
       "download_url": "https://github.com/bdloner/diamond-mod-releases/releases/download/gta6-v1.0.1/gta6-thai-v1.0.1.zip",
       "sha256": "709a39e4878102e509ea4000ca5ccd009502fb3bd842b544ff6ba41537481650",
       "size_bytes": 54860424,
-      "release_tag": "gta6-v1.0.1"
+      "release_tag": "gta6-v1.0.1",
+      "package_size_bytes": 54860424,
+      "progress": {
+        "updated_at": "2026-12-21",
+        "translated_done": 575127,
+        "translated_total": 575127,
+        "translated_percent": 100.0,
+        "qa_done": 520234,
+        "qa_total": 575127,
+        "qa_percent": 90.46,
+        "categories": [
+          {
+            "label": "UI / เมนู / ไอเทม",
+            "label_en": "UI / Menus / Items",
+            "done": 230560,
+            "total": 230560
+          },
+          {
+            "label": "เนื้อเรื่องหลัก",
+            "label_en": "Main Story",
+            "done": 78497,
+            "total": 78497
+          },
+          {
+            "label": "ภารกิจเสริม / กิจกรรม",
+            "label_en": "Sidequests / Activities",
+            "done": 48120,
+            "total": 48120
+          },
+          {
+            "label": "เอกสาร / สื่อ / วิทยุ",
+            "label_en": "Lore / Docs / Media",
+            "done": 5757,
+            "total": 5757
+          },
+          {
+            "label": "โทรศัพท์ / แชท / โซเชียล",
+            "label_en": "Phone / Chat / Social",
+            "done": 18897,
+            "total": 18897
+          },
+          {
+            "label": "บทพูดตัวละคร / NPC",
+            "label_en": "NPC & Ambient",
+            "done": 193296,
+            "total": 193296
+          }
+        ]
+      },
+      "changelog_en": [
+        "Encrypted all translation data and title strings into a single protected bundle",
+        "Automatic in-memory integrity verification before displaying text",
+        "Hardened runtime behavior and removed translated text from log files"
+      ],
+      "team_profile": {
+        "name": "Diamond Hands",
+        "avatar": "assets/team_diamond_hands.jpg",
+        "donate_qr": "assets/team_diamond_hands_qr.png",
+        "tagline": "ทีมแปลเกมภาษาไทยคุณภาพ สำนวนเป็นธรรมชาติ อ่านง่าย",
+        "tagline_en": "Thai game localization team focused on natural, expressive dialogue",
+        "bio": "ตั้งใจถ่ายทอดบทสนทนา ซับไตเติล และข้อความภายในเกมให้ได้อารมณ์ใกล้เคียงต้นฉบับมากที่สุด พร้อมอัปเดตและดูแลคุณภาพงานแปลอย่างต่อเนื่อง",
+        "bio_en": "Dedicated to bringing subtitles, dialogue, and in-game text into natural Thai while preserving character voice and original tone.",
+        "facebook_url": "https://www.facebook.com/thediamondhands/",
+        "donate_url": "https://ezdn.app/thediamondhands"
+      }
     }
   ]
 }
