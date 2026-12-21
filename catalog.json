@@ -46,7 +46,7 @@
         {
           "source": "thai_text.bin",
           "target": "thai_text.bin",
-          "size_bytes": 54662645
+          "size_bytes": 54662673
         },
         {
           "source": "title_font.ttf",
@@ -76,10 +76,10 @@
         "Clean one-click uninstall and restore"
       ],
       "download_url": "https://github.com/bdloner/diamond-mod-releases/releases/download/gta6-v1.0.2/gta6-thai-v1.0.2.zip",
-      "sha256": "1966c954a649396bbef3f56bf66db5386f515e443845cf289fc99d0f9c7986c4",
-      "size_bytes": 54861172,
+      "sha256": "03ae0f2df6e92a8ae2d7b6c64caad591e77ac371511c0590d5a86efd3c4d97a0",
+      "size_bytes": 54861200,
       "release_tag": "gta6-v1.0.3",
-      "package_size_bytes": 54861172,
+      "package_size_bytes": 54861200,
       "progress": {
         "updated_at": "2026-12-21",
         "translated_done": 575127,
