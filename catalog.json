@@ -1,11 +1,11 @@
 {
   "schema": 2,
-  "generated_at": "2026-12-23 00:32:44",
+  "generated_at": "2026-12-23 01:16:31",
   "launcher": {
     "version": "1.0.11",
     "download_url": "https://github.com/bdloner/diamond-mod-releases/releases/download/launcher-latest/DiamondModLauncher.exe",
-    "sha256": "f9d204fbc948d663bf59fe1fc4ac7d6d497dac909eaff1df2a4e6077fcb39108",
-    "size_bytes": 12771164,
+    "sha256": "f2711ffbc896d1072ed9318ad4755b1946b2497341c9c12f5a6284de4ab9bfac",
+    "size_bytes": 12770953,
     "updated_at": "2026-12-23"
   },
   "mods": [
@@ -16,7 +16,7 @@
       "subtitle": "ม็อดซับไทยและข้อความภาษาไทยภายในเกม",
       "subtitle_en": "Thai subtitles and in-game text localization",
       "team": "Diamond Hands",
-      "version": "v1.0.9",
+      "version": "v1.0.10",
       "updated_at": "2026-12-23",
       "category": "Open World",
       "platforms": [
@@ -46,7 +46,7 @@
         {
           "source": "thai_text.bin",
           "target": "thai_text.bin",
-          "size_bytes": 54660462
+          "size_bytes": 54658006
         },
         {
           "source": "title_font.ttf",
@@ -75,11 +75,11 @@
         "Checks file readiness automatically before installing",
         "Clean one-click uninstall and restore"
       ],
-      "download_url": "https://github.com/bdloner/diamond-mod-releases/releases/download/gta6-v1.0.9/gta6-thai-v1.0.9.zip",
-      "sha256": "96f1bbf28d1d316f25a0c978d29d2a986f3df9fbe3e85974a67d93406ddf4971",
-      "size_bytes": 54864607,
-      "release_tag": "gta6-v1.0.9",
-      "package_size_bytes": 54864607,
+      "download_url": "https://github.com/bdloner/diamond-mod-releases/releases/download/gta6-v1.0.10/gta6-thai-v1.0.10.zip",
+      "sha256": "4550e23ba9df3e176b75f0f321717f451fb14ac3db8ba6f6b612ca80315af2d4",
+      "size_bytes": 54862151,
+      "release_tag": "gta6-v1.0.10",
+      "package_size_bytes": 54862151,
       "progress": {
         "updated_at": "2026-12-22",
         "translated_done": 575127,
