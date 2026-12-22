@@ -1,11 +1,11 @@
 {
   "schema": 2,
-  "generated_at": "2026-12-22 21:01:51",
+  "generated_at": "2026-12-22 21:05:14",
   "launcher": {
     "version": "1.0.11",
     "download_url": "https://github.com/bdloner/diamond-mod-releases/releases/download/launcher-latest/DiamondModLauncher.exe",
-    "sha256": "23ea224556a5cf4db58770a3bf1ad4d025c611b60d74f11a6a444a2c23669221",
-    "size_bytes": 12771015,
+    "sha256": "c34ebddd4be4a8e40e6a62d47f289aa961e797de6e9432f75aad9e562903f68c",
+    "size_bytes": 12769920,
     "updated_at": "2026-12-22"
   },
   "mods": [
