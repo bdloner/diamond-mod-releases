@@ -1,12 +1,12 @@
 {
   "schema": 2,
-  "generated_at": "2026-12-22 22:27:53",
+  "generated_at": "2026-12-23 00:32:44",
   "launcher": {
     "version": "1.0.11",
     "download_url": "https://github.com/bdloner/diamond-mod-releases/releases/download/launcher-latest/DiamondModLauncher.exe",
-    "sha256": "195fe58e342b9e6b862099b6d70748d451ef631e6e914bd7d49f567a5c7d091a",
-    "size_bytes": 12771236,
-    "updated_at": "2026-12-22"
+    "sha256": "f9d204fbc948d663bf59fe1fc4ac7d6d497dac909eaff1df2a4e6077fcb39108",
+    "size_bytes": 12771164,
+    "updated_at": "2026-12-23"
   },
   "mods": [
     {
@@ -16,8 +16,8 @@
       "subtitle": "ม็อดซับไทยและข้อความภาษาไทยภายในเกม",
       "subtitle_en": "Thai subtitles and in-game text localization",
       "team": "Diamond Hands",
-      "version": "v1.0.7",
-      "updated_at": "2026-12-22",
+      "version": "v1.0.9",
+      "updated_at": "2026-12-23",
       "category": "Open World",
       "platforms": [
         "standalone"
@@ -46,7 +46,7 @@
         {
           "source": "thai_text.bin",
           "target": "thai_text.bin",
-          "size_bytes": 54660367
+          "size_bytes": 54660462
         },
         {
           "source": "title_font.ttf",
@@ -75,11 +75,11 @@
         "Checks file readiness automatically before installing",
         "Clean one-click uninstall and restore"
       ],
-      "download_url": "https://github.com/bdloner/diamond-mod-releases/releases/download/gta6-v1.0.7/gta6-thai-v1.0.7.zip",
-      "sha256": "152748b4d32dacfdaee6c9ff712e06658b6454a48574b850c2295a3f81d5158a",
-      "size_bytes": 54864512,
-      "release_tag": "gta6-v1.0.7",
-      "package_size_bytes": 54864512,
+      "download_url": "https://github.com/bdloner/diamond-mod-releases/releases/download/gta6-v1.0.9/gta6-thai-v1.0.9.zip",
+      "sha256": "96f1bbf28d1d316f25a0c978d29d2a986f3df9fbe3e85974a67d93406ddf4971",
+      "size_bytes": 54864607,
+      "release_tag": "gta6-v1.0.9",
+      "package_size_bytes": 54864607,
       "progress": {
         "updated_at": "2026-12-22",
         "translated_done": 575127,
