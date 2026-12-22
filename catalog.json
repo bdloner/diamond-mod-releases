@@ -1,11 +1,11 @@
 {
   "schema": 2,
-  "generated_at": "2026-12-23 01:16:31",
+  "generated_at": "2026-12-23 01:33:04",
   "launcher": {
-    "version": "1.0.11",
+    "version": "1.0.12",
     "download_url": "https://github.com/bdloner/diamond-mod-releases/releases/download/launcher-latest/DiamondModLauncher.exe",
-    "sha256": "f2711ffbc896d1072ed9318ad4755b1946b2497341c9c12f5a6284de4ab9bfac",
-    "size_bytes": 12770953,
+    "sha256": "37ce8a30f671ca0e1f03fb1ee427d0f13394640fb8519c6a236a75ff7241479b",
+    "size_bytes": 12775121,
     "updated_at": "2026-12-23"
   },
   "mods": [
@@ -31,11 +31,14 @@
       "hero": "assets/gta6_hero.jpg",
       "description": "แปลซับไตเติล บทสนทนา และข้อความหลักภายในเกมเป็นภาษาไทยด้วยสำนวนที่เป็นธรรมชาติ อ่านง่าย พร้อมฟอนต์ภาษาไทยที่ออกแบบมาให้เข้ากับตัวเกม",
       "description_en": "Natural Thai translation for subtitles, dialogue, and key in-game text with custom Thai fonts designed to fit the game cleanly.",
-      "detect_paths": [
-        "%LOCALAPPDATA%\\AmericasLauncher\\sources\\vodka\\target\\release",
-        "%LOCALAPPDATA%\\AmericasLauncher"
+      "detect_markers": [
+        "vodka.exe"
       ],
-      "target_dir": "%LOCALAPPDATA%\\AmericasLauncher\\sources\\vodka\\target\\release\\mods",
+      "detect_paths": [
+        "%LOCALAPPDATA%\\vodka",
+        "%LOCALAPPDATA%\\AmericasLauncher\\sources\\vodka\\target\\release"
+      ],
+      "target_dir": "{game}\\mods",
       "launch_hint": "outputs\\Play-Thai.cmd",
       "files": [
         {
