@@ -1,11 +1,11 @@
 {
   "schema": 2,
-  "generated_at": "2026-12-22 22:01:16",
+  "generated_at": "2026-12-22 22:27:53",
   "launcher": {
     "version": "1.0.11",
     "download_url": "https://github.com/bdloner/diamond-mod-releases/releases/download/launcher-latest/DiamondModLauncher.exe",
-    "sha256": "ca73e5dbaead7adc8d0d4a4ada42a679dc5b4a95df1782dbc91e823b05989e4f",
-    "size_bytes": 12770629,
+    "sha256": "195fe58e342b9e6b862099b6d70748d451ef631e6e914bd7d49f567a5c7d091a",
+    "size_bytes": 12771236,
     "updated_at": "2026-12-22"
   },
   "mods": [
@@ -16,7 +16,7 @@
       "subtitle": "ม็อดซับไทยและข้อความภาษาไทยภายในเกม",
       "subtitle_en": "Thai subtitles and in-game text localization",
       "team": "Diamond Hands",
-      "version": "v1.0.6",
+      "version": "v1.0.7",
       "updated_at": "2026-12-22",
       "category": "Open World",
       "platforms": [
@@ -46,7 +46,7 @@
         {
           "source": "thai_text.bin",
           "target": "thai_text.bin",
-          "size_bytes": 54660277
+          "size_bytes": 54660367
         },
         {
           "source": "title_font.ttf",
@@ -75,19 +75,19 @@
         "Checks file readiness automatically before installing",
         "Clean one-click uninstall and restore"
       ],
-      "download_url": "https://github.com/bdloner/diamond-mod-releases/releases/download/gta6-v1.0.6/gta6-thai-v1.0.6.zip",
-      "sha256": "e25e66a3fa53ea66cdb665521007de151580be3fc6436f139ebcd4f89d85ce33",
-      "size_bytes": 54864421,
-      "release_tag": "gta6-v1.0.6",
-      "package_size_bytes": 54864421,
+      "download_url": "https://github.com/bdloner/diamond-mod-releases/releases/download/gta6-v1.0.7/gta6-thai-v1.0.7.zip",
+      "sha256": "152748b4d32dacfdaee6c9ff712e06658b6454a48574b850c2295a3f81d5158a",
+      "size_bytes": 54864512,
+      "release_tag": "gta6-v1.0.7",
+      "package_size_bytes": 54864512,
       "progress": {
-        "updated_at": "2026-12-21",
+        "updated_at": "2026-12-22",
         "translated_done": 575127,
         "translated_total": 575127,
         "translated_percent": 100.0,
-        "qa_done": 520234,
+        "qa_done": 575127,
         "qa_total": 575127,
-        "qa_percent": 90.46,
+        "qa_percent": 100.0,
         "categories": [
           {
             "label": "UI / เมนู / ไอเทม",
